@@ -1,0 +1,586 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4A1111111111111111110201 /* LaunchLensApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1111111111111111110301 /* LaunchLensApp.swift */; };
+		4A1111111111111111110202 /* ActionCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1111111111111111110302 /* ActionCoordinator.swift */; };
+		4A1111111111111111110203 /* BackupService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1111111111111111110303 /* BackupService.swift */; };
+		4A1111111111111111110204 /* CommandRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1111111111111111110304 /* CommandRunner.swift */; };
+		4A1111111111111111110205 /* LaunchctlService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1111111111111111110305 /* LaunchctlService.swift */; };
+		4A1111111111111111110206 /* OperationLogStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1111111111111111110306 /* OperationLogStore.swift */; };
+		4A1111111111111111110207 /* HelperProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1111111111111111110307 /* HelperProtocol.swift */; };
+		4A1111111111111111110208 /* PrivilegedHelperClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1111111111111111110308 /* PrivilegedHelperClient.swift */; };
+		4A1111111111111111110209 /* BackupRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1111111111111111110309 /* BackupRecord.swift */; };
+		4A111111111111111111020A /* StartupItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A111111111111111111030A /* StartupItem.swift */; };
+		4A111111111111111111020B /* PlistReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A111111111111111111030B /* PlistReader.swift */; };
+		4A111111111111111111020C /* StartupItemRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A111111111111111111030C /* StartupItemRepository.swift */; };
+		4A111111111111111111020D /* BTMScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A111111111111111111030D /* BTMScanner.swift */; };
+		4A111111111111111111020E /* LaunchdScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A111111111111111111030E /* LaunchdScanner.swift */; };
+		4A111111111111111111020F /* ItemDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A111111111111111111030F /* ItemDetailView.swift */; };
+		4A1111111111111111110210 /* ItemListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1111111111111111110310 /* ItemListView.swift */; };
+		4A1111111111111111110211 /* ItemsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1111111111111111110311 /* ItemsViewModel.swift */; };
+		4A1111111111111111110212 /* AuthorizationSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1111111111111111110314 /* AuthorizationSession.swift */; };
+		4A1111111111111111110213 /* PlistReaderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1111111111111111110315 /* PlistReaderTests.swift */; };
+		4A1111111111111111110214 /* ActionCoordinatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1111111111111111110316 /* ActionCoordinatorTests.swift */; };
+		4A1111111111111111110215 /* ScannerAndLaunchctlTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1111111111111111110317 /* ScannerAndLaunchctlTests.swift */; };
+		4A1111111111111111110216 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4A1111111111111111110319 /* Assets.xcassets */; };
+		4A1111111111111111110217 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A111111111111111111031A /* SettingsView.swift */; };
+		4A1111111111111111110218 /* BTMScannerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A111111111111111111031B /* BTMScannerTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4A1111111111111111112007 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4A1111111111111111111001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4A1111111111111111111002;
+			remoteInfo = LaunchLens;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		4A1111111111111111110301 /* LaunchLensApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchLensApp.swift; sourceTree = "<group>"; };
+		4A1111111111111111110302 /* ActionCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionCoordinator.swift; sourceTree = "<group>"; };
+		4A1111111111111111110303 /* BackupService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupService.swift; sourceTree = "<group>"; };
+		4A1111111111111111110304 /* CommandRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandRunner.swift; sourceTree = "<group>"; };
+		4A1111111111111111110305 /* LaunchctlService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchctlService.swift; sourceTree = "<group>"; };
+		4A1111111111111111110306 /* OperationLogStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OperationLogStore.swift; sourceTree = "<group>"; };
+		4A1111111111111111110307 /* HelperProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelperProtocol.swift; sourceTree = "<group>"; };
+		4A1111111111111111110308 /* PrivilegedHelperClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivilegedHelperClient.swift; sourceTree = "<group>"; };
+		4A1111111111111111110309 /* BackupRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupRecord.swift; sourceTree = "<group>"; };
+		4A111111111111111111030A /* StartupItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartupItem.swift; sourceTree = "<group>"; };
+		4A111111111111111111030B /* PlistReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlistReader.swift; sourceTree = "<group>"; };
+		4A111111111111111111030C /* StartupItemRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartupItemRepository.swift; sourceTree = "<group>"; };
+		4A111111111111111111030D /* BTMScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BTMScanner.swift; sourceTree = "<group>"; };
+		4A111111111111111111030E /* LaunchdScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchdScanner.swift; sourceTree = "<group>"; };
+		4A111111111111111111030F /* ItemDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemDetailView.swift; sourceTree = "<group>"; };
+		4A1111111111111111110310 /* ItemListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemListView.swift; sourceTree = "<group>"; };
+		4A1111111111111111110311 /* ItemsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemsViewModel.swift; sourceTree = "<group>"; };
+		4A1111111111111111110312 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		4A1111111111111111110313 /* LaunchLens.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LaunchLens.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4A1111111111111111110314 /* AuthorizationSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthorizationSession.swift; sourceTree = "<group>"; };
+		4A1111111111111111110315 /* PlistReaderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlistReaderTests.swift; sourceTree = "<group>"; };
+		4A1111111111111111110316 /* ActionCoordinatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionCoordinatorTests.swift; sourceTree = "<group>"; };
+		4A1111111111111111110317 /* ScannerAndLaunchctlTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerAndLaunchctlTests.swift; sourceTree = "<group>"; };
+		4A1111111111111111110318 /* LaunchLensTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LaunchLensTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4A1111111111111111110319 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4A111111111111111111031A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		4A111111111111111111031B /* BTMScannerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BTMScannerTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4A1111111111111111111004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A1111111111111111112004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4A1111111111111111110401 /* LaunchLens */ = {
+			isa = PBXGroup;
+			children = (
+				4A1111111111111111110402 /* App */,
+				4A1111111111111111110319 /* Assets.xcassets */,
+				4A1111111111111111110403 /* Core */,
+				4A111111111111111111040A /* UI */,
+			);
+			path = LaunchLens;
+			sourceTree = "<group>";
+		};
+		4A1111111111111111110402 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4A1111111111111111110301 /* LaunchLensApp.swift */,
+				4A1111111111111111110312 /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		4A1111111111111111110403 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				4A1111111111111111110404 /* Actions */,
+				4A1111111111111111110405 /* IPC */,
+				4A1111111111111111110406 /* Models */,
+				4A1111111111111111110407 /* Parsing */,
+				4A1111111111111111110408 /* Repository */,
+				4A1111111111111111110409 /* Sources */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		4A1111111111111111110404 /* Actions */ = {
+			isa = PBXGroup;
+			children = (
+				4A1111111111111111110302 /* ActionCoordinator.swift */,
+				4A1111111111111111110303 /* BackupService.swift */,
+				4A1111111111111111110304 /* CommandRunner.swift */,
+				4A1111111111111111110305 /* LaunchctlService.swift */,
+				4A1111111111111111110306 /* OperationLogStore.swift */,
+			);
+			path = Actions;
+			sourceTree = "<group>";
+		};
+		4A1111111111111111110405 /* IPC */ = {
+			isa = PBXGroup;
+			children = (
+				4A1111111111111111110314 /* AuthorizationSession.swift */,
+				4A1111111111111111110307 /* HelperProtocol.swift */,
+				4A1111111111111111110308 /* PrivilegedHelperClient.swift */,
+			);
+			path = IPC;
+			sourceTree = "<group>";
+		};
+		4A1111111111111111110406 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4A1111111111111111110309 /* BackupRecord.swift */,
+				4A111111111111111111030A /* StartupItem.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		4A1111111111111111110407 /* Parsing */ = {
+			isa = PBXGroup;
+			children = (
+				4A111111111111111111030B /* PlistReader.swift */,
+			);
+			path = Parsing;
+			sourceTree = "<group>";
+		};
+		4A1111111111111111110408 /* Repository */ = {
+			isa = PBXGroup;
+			children = (
+				4A111111111111111111030C /* StartupItemRepository.swift */,
+			);
+			path = Repository;
+			sourceTree = "<group>";
+		};
+		4A1111111111111111110409 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				4A111111111111111111030D /* BTMScanner.swift */,
+				4A111111111111111111030E /* LaunchdScanner.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		4A111111111111111111040A /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				4A111111111111111111030F /* ItemDetailView.swift */,
+				4A1111111111111111110310 /* ItemListView.swift */,
+				4A1111111111111111110311 /* ItemsViewModel.swift */,
+				4A111111111111111111031A /* SettingsView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		4A111111111111111111040B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4A1111111111111111110313 /* LaunchLens.app */,
+				4A1111111111111111110318 /* LaunchLensTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4A111111111111111111040C /* LaunchLensTests */ = {
+			isa = PBXGroup;
+			children = (
+				4A111111111111111111031B /* BTMScannerTests.swift */,
+				4A1111111111111111110315 /* PlistReaderTests.swift */,
+				4A1111111111111111110316 /* ActionCoordinatorTests.swift */,
+				4A1111111111111111110317 /* ScannerAndLaunchctlTests.swift */,
+			);
+			path = LaunchLensTests;
+			sourceTree = "<group>";
+		};
+		4A111111111111111111100C = {
+			isa = PBXGroup;
+			children = (
+				4A1111111111111111110401 /* LaunchLens */,
+				4A111111111111111111040C /* LaunchLensTests */,
+				4A111111111111111111040B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4A1111111111111111111002 /* LaunchLens */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4A1111111111111111111007 /* Build configuration list for PBXNativeTarget "LaunchLens" */;
+			buildPhases = (
+				4A1111111111111111111003 /* Sources */,
+				4A1111111111111111111004 /* Frameworks */,
+				4A1111111111111111111005 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LaunchLens;
+			productName = LaunchLens;
+			productReference = 4A1111111111111111110313 /* LaunchLens.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4A1111111111111111112002 /* LaunchLensTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4A1111111111111111112009 /* Build configuration list for PBXNativeTarget "LaunchLensTests" */;
+			buildPhases = (
+				4A1111111111111111112003 /* Sources */,
+				4A1111111111111111112004 /* Frameworks */,
+				4A1111111111111111112005 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4A1111111111111111112008 /* PBXTargetDependency */,
+			);
+			name = LaunchLensTests;
+			productName = LaunchLensTests;
+			productReference = 4A1111111111111111110318 /* LaunchLensTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4A1111111111111111111001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					4A1111111111111111111002 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					4A1111111111111111112002 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 4A1111111111111111111002;
+					};
+				};
+			};
+			buildConfigurationList = 4A1111111111111111111006 /* Build configuration list for PBXProject "LaunchLens" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4A111111111111111111100C;
+			productRefGroup = 4A111111111111111111040B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4A1111111111111111111002 /* LaunchLens */,
+				4A1111111111111111112002 /* LaunchLensTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4A1111111111111111111005 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A1111111111111111110216 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A1111111111111111112005 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4A1111111111111111111003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A1111111111111111110201 /* LaunchLensApp.swift in Sources */,
+				4A1111111111111111110202 /* ActionCoordinator.swift in Sources */,
+				4A1111111111111111110203 /* BackupService.swift in Sources */,
+				4A1111111111111111110204 /* CommandRunner.swift in Sources */,
+				4A1111111111111111110205 /* LaunchctlService.swift in Sources */,
+				4A1111111111111111110206 /* OperationLogStore.swift in Sources */,
+				4A1111111111111111110207 /* HelperProtocol.swift in Sources */,
+				4A1111111111111111110208 /* PrivilegedHelperClient.swift in Sources */,
+				4A1111111111111111110209 /* BackupRecord.swift in Sources */,
+				4A111111111111111111020A /* StartupItem.swift in Sources */,
+				4A111111111111111111020B /* PlistReader.swift in Sources */,
+				4A111111111111111111020C /* StartupItemRepository.swift in Sources */,
+				4A111111111111111111020D /* BTMScanner.swift in Sources */,
+				4A111111111111111111020E /* LaunchdScanner.swift in Sources */,
+				4A111111111111111111020F /* ItemDetailView.swift in Sources */,
+				4A1111111111111111110210 /* ItemListView.swift in Sources */,
+				4A1111111111111111110211 /* ItemsViewModel.swift in Sources */,
+				4A1111111111111111110212 /* AuthorizationSession.swift in Sources */,
+				4A1111111111111111110217 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A1111111111111111112003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A1111111111111111110218 /* BTMScannerTests.swift in Sources */,
+				4A1111111111111111110213 /* PlistReaderTests.swift in Sources */,
+				4A1111111111111111110214 /* ActionCoordinatorTests.swift in Sources */,
+				4A1111111111111111110215 /* ScannerAndLaunchctlTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4A1111111111111111112008 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4A1111111111111111111002 /* LaunchLens */;
+			targetProxy = 4A1111111111111111112007 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4A1111111111111111111008 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = F9M3UZ669L;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				ONLY_ACTIVE_ARCH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4A1111111111111111111009 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = F9M3UZ669L;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		4A111111111111111111100A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LaunchLens/App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = LaunchLens;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = me.tianshilei.LaunchLens;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4A111111111111111111100B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LaunchLens/App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = LaunchLens;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = me.tianshilei.LaunchLens;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		4A111111111111111111200A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = me.tianshilei.LaunchLensTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LaunchLens.app/Contents/MacOS/LaunchLens";
+			};
+			name = Debug;
+		};
+		4A111111111111111111200B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = me.tianshilei.LaunchLensTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LaunchLens.app/Contents/MacOS/LaunchLens";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4A1111111111111111111006 /* Build configuration list for PBXProject "LaunchLens" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A1111111111111111111008 /* Debug */,
+				4A1111111111111111111009 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4A1111111111111111111007 /* Build configuration list for PBXNativeTarget "LaunchLens" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A111111111111111111100A /* Debug */,
+				4A111111111111111111100B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4A1111111111111111112009 /* Build configuration list for PBXNativeTarget "LaunchLensTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A111111111111111111200A /* Debug */,
+				4A111111111111111111200B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4A1111111111111111111001 /* Project object */;
+}
